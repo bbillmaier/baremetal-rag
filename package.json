@@ -1,0 +1,34 @@
+{
+  "name": "baremetal-rag",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline, CPU-only RAG chatbot for maintenance documents",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "db:up": "docker compose up -d db",
+    "models": "node scripts/models.ts",
+    "ingest": "node server/ingest/cli.ts",
+    "build:web": "node scripts/build-web.ts",
+    "dev:web": "node scripts/build-web.ts --watch",
+    "start": "node server/main.ts",
+    "eval": "node eval/run.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

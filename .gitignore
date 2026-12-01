@@ -1,0 +1,7 @@
+node_modules/
+runtime/
+web/dist/
+data/docs/
+data/derived/
+.env
+*.log

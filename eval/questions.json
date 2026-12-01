@@ -1,0 +1,16 @@
+[
+  { "q": "Engine fails to crank, nothing happens when I turn the key", "expect": [{ "doc": "280-10", "pages": [287] }] },
+  { "q": "Engine cranks slowly", "expect": [{ "doc": "280-10", "pages": [287] }] },
+  { "q": "Lots of exhaust smoke once the engine is warmed up", "expect": [{ "doc": "280-10", "pages": [288] }] },
+  { "q": "Engine starts but misfires and lacks power", "expect": [{ "doc": "280-10", "pages": [288] }] },
+  { "q": "Personnel heater is not producing any heat", "expect": [{ "doc": "280-10", "pages": [289] }] },
+  { "q": "Spotlight won't turn on", "expect": [{ "doc": "280-10", "pages": [292, 293] }] },
+  { "q": "Engine stopped after driving through deep water and will not crank", "expect": [{ "doc": "280-10", "pages": [286] }] },
+  { "q": "Aircraft piston engine fails to start, what are the probable causes?", "expect": [{ "doc": "FAA", "pages": [36] }, { "doc": "Engine_Troubleshooting", "pages": [2] }] },
+  { "q": "Rough running engine remedy", "expect": [{ "doc": "FAA", "pages": [36, 37] }, { "doc": "Engine_Troubleshooting", "pages": [2, 3] }] },
+  { "q": "Turbojet engine rpm hangs up during starting", "expect": [{ "doc": "FAA", "pages": [60, 61] }, { "doc": "Engine_Troubleshooting", "pages": [8, 9] }] },
+  { "q": "Turbine engine has high oil consumption", "expect": [{ "doc": "FAA", "pages": [60, 61] }, { "doc": "Engine_Troubleshooting", "pages": [8, 9] }] },
+  { "q": "How do I perform a differential compression test?", "expect": [{ "doc": "FAA", "pages": [39, 40] }, { "doc": "Engine_Troubleshooting", "pages": [5, 6] }] },
+  { "q": "Hissing sound when pulling the propeller through", "expect": [{ "doc": "FAA", "pages": [38, 39] }, { "doc": "Engine_Troubleshooting", "pages": [4, 5] }] },
+  { "q": "When should a cylinder be replaced?", "expect": [{ "doc": "FAA", "pages": [41] }, { "doc": "Engine_Troubleshooting", "pages": [7] }] }
+]
